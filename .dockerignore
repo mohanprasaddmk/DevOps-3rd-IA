@@ -1,0 +1,11 @@
+.git
+.gitignore
+.vscode/
+venv/
+__pycache__/
+*.pyc
+terraform/
+ansible/
+kubernetes/
+.github/
+README.md
