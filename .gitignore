@@ -13,6 +13,7 @@ venv/
 *.tfstate.*
 crash.log
 *.tfvars
+terraform.exe
 
 # IDE / OS specific
 .vscode/
